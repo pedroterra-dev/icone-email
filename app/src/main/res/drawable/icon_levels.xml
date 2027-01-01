@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A barra de progresso leva o nivel de 0 a 10000 em 1150 ms: 1 volta da animacao -->
+<level-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:maxLevel="435" android:drawable="@drawable/frame_00" />
+    <item android:maxLevel="870" android:drawable="@drawable/frame_01" />
+    <item android:maxLevel="1304" android:drawable="@drawable/frame_02" />
+    <item android:maxLevel="1739" android:drawable="@drawable/frame_03" />
+    <item android:maxLevel="2174" android:drawable="@drawable/frame_04" />
+    <item android:maxLevel="2609" android:drawable="@drawable/frame_05" />
+    <item android:maxLevel="3043" android:drawable="@drawable/frame_06" />
+    <item android:maxLevel="3478" android:drawable="@drawable/frame_07" />
+    <item android:maxLevel="3913" android:drawable="@drawable/frame_08" />
+    <item android:maxLevel="4348" android:drawable="@drawable/frame_09" />
+    <item android:maxLevel="4783" android:drawable="@drawable/frame_10" />
+    <item android:maxLevel="5217" android:drawable="@drawable/frame_11" />
+    <item android:maxLevel="5652" android:drawable="@drawable/frame_12" />
+    <item android:maxLevel="6087" android:drawable="@drawable/frame_13" />
+    <item android:maxLevel="6522" android:drawable="@drawable/frame_14" />
+    <item android:maxLevel="6957" android:drawable="@drawable/frame_15" />
+    <item android:maxLevel="7391" android:drawable="@drawable/frame_16" />
+    <item android:maxLevel="7826" android:drawable="@drawable/frame_17" />
+    <item android:maxLevel="8261" android:drawable="@drawable/frame_18" />
+    <item android:maxLevel="8696" android:drawable="@drawable/frame_19" />
+    <item android:maxLevel="9130" android:drawable="@drawable/frame_20" />
+    <item android:maxLevel="9565" android:drawable="@drawable/frame_21" />
+    <item android:maxLevel="10000" android:drawable="@drawable/frame_22" />
+</level-list>

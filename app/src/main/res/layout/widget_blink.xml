@@ -1,29 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 23 quadros x 50 ms = 1 volta da animacao -->
+<!-- Um widget nao roda codigo proprio. A barra de progresso se anima sozinha e troca os quadros -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent">
-  <ViewFlipper android:layout_width="match_parent" android:layout_height="match_parent" android:autoStart="true" android:flipInterval="50" android:animateFirstView="false">
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_00" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_01" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_02" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_03" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_04" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_05" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_06" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_07" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_08" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_09" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_10" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_11" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_12" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_13" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_14" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_15" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_16" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_17" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_18" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_19" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_20" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_21" android:contentDescription="@string/mail" />
-    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:src="@drawable/frame_22" android:contentDescription="@string/mail" />
-  </ViewFlipper>
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/mail"
+        android:indeterminate="true"
+        android:indeterminateBehavior="repeat"
+        android:indeterminateDrawable="@drawable/icon_levels"
+        android:indeterminateDuration="1150"
+        android:indeterminateOnly="true"
+        android:interpolator="@android:anim/linear_interpolator"
+        android:maxWidth="1000dp"
+        android:maxHeight="1000dp" />
 </FrameLayout>
