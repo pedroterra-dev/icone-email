@@ -1,6 +1,6 @@
 # Ícone Email
 
-Widget Android com fundo transparente. O ícone fica parado e pisca enquanto houver notificação de email na barra. Um toque abre o app de email.
+Widget Android com fundo transparente. O ícone fica parado e pisca quando chega email no Gmail. Um toque abre o Gmail e para de piscar.
 
 ## Gerar o APK
 1. Envie esta pasta para um repositório no GitHub (com a pasta oculta `.github`).
@@ -8,12 +8,11 @@ Widget Android com fundo transparente. O ícone fica parado e pisca enquanto hou
 
 ## Instalar
 1. No celular, abra o release, baixe `icone-email.apk` e instale.
-2. Abra o app e toque em **Liberar acesso às notificações**.
-   No Android 13 ou mais novo, se a opção estiver bloqueada: Configurações > Apps > Ícone Email > menu ⋮ > **Permitir configurações restritas**, e tente de novo.
+2. Abra o app, toque em **Escolher conta do Gmail** e permita a leitura.
 3. Toque em **Adicionar à tela inicial** e depois em **Testar**.
 
 ## Observações
-- O app de email precisa estar com as notificações ligadas.
-- O ícone para quando a notificação some (email aberto ou notificação dispensada).
-- O app não tem permissão de internet e não guarda o conteúdo das notificações.
+- Funciona com o app Gmail, pela API pública de marcadores dele: https://developers.google.com/workspace/gmail/android
+- O app lê só a contagem de não lidos, nunca os emails, e não tem permissão de internet.
+- O ícone para quando você toca nele ou lê um email.
 - `app/teste.keystore` é uma chave de teste com senha pública. Não use para publicar na Play Store.
