@@ -1,2 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources><color name="fundo">#151517</color></resources>
+<resources>
+    <color name="fundo">#151517</color>
+    <color name="laranja">#FA5A1F</color>
+    <color name="texto">#F4F2F0</color>
+    <color name="suave">#ABABB2</color>
+</resources>
