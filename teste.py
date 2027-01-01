@@ -21,6 +21,17 @@ open('telas/pedido.xml','w').write(dump())
 tap('Add to home'); time.sleep(3); shot('3-depois')
 tap('Testar'); time.sleep(1); shot('4-piscando')
 sh('shell input keyevent HOME'); time.sleep(3)
-for i in range(4): shot(f'5-casa{i}'); time.sleep(.2)
-sh('shell screenrecord --time-limit 8 /sdcard/v.mp4'); sh('pull /sdcard/v.mp4 telas/v.mp4')
+import hashlib
+def serie(nome,n):
+    hs=[]; t0=time.time()
+    for i in range(n):
+        d=s.run('adb exec-out screencap -p',shell=True,capture_output=True).stdout
+        h=hashlib.md5(d).hexdigest()[:5]; hs.append(f'{time.time()-t0:.1f}:{h}')
+        if i in (0,1,2,n-3,n-2,n-1): open(f'telas/{nome}{i:02d}.png','wb').write(d)
+        time.sleep(.13+.17*(i%5))
+    return nome+' '+' '.join(hs)+'\n'
+r=serie('a',40)
+sh('shell input keyevent SLEEP'); time.sleep(4); sh('shell input keyevent WAKEUP'); time.sleep(1); sh('shell wm dismiss-keyguard'); time.sleep(3)
+r+=serie('b',20)
+open('telas/serie.txt','w').write(r)
 open('telas/log.txt','w').write(sh('logcat -d -v brief AndroidRuntime:E IconeEmail:V *:S'))
