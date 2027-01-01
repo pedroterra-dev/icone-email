@@ -1,0 +1,18 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "br.terra.icone"
+    compileSdk 35
+    defaultConfig {
+        applicationId "br.terra.icone"
+        minSdk 26
+        targetSdk 35
+        versionCode((System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger())
+        versionName "1.0"
+    }
+    // Chave fixa de teste: assim uma versao nova instala por cima da antiga
+    signingConfigs {
+        debug { storeFile file("teste.keystore"); storePassword "android"; keyAlias "teste"; keyPassword "android" }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

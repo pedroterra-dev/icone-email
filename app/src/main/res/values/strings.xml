@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ícone Email</string>
+    <string name="rest">Nenhum email novo</string>
+    <string name="mail">Email novo</string>
+</resources>
